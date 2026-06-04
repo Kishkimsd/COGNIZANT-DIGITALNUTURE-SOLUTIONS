@@ -1,0 +1,208 @@
+/* BODY */
+
+body{
+    background:#f4f7fc;
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background:linear-gradient(90deg,#0d6efd,#00b4ff)!important;
+    box-shadow:0 2px 10px rgba(0,0,0,0.15);
+}
+
+.navbar-brand{
+    font-size:1.6rem;
+    font-weight:bold;
+}
+
+.nav-link{
+    color:white!important;
+    margin-left:10px;
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    color:#ffd700!important;
+}
+
+/* HERO */
+
+.hero-section{
+    background:linear-gradient(135deg,#0d6efd,#00c6ff);
+    color:white;
+    padding:120px 20px;
+    text-align:center;
+}
+
+.hero-section h1{
+    font-size:4rem;
+    font-weight:bold;
+}
+
+.hero-section p{
+    font-size:1.3rem;
+}
+
+.hero-section .btn{
+    margin-top:20px;
+    border-radius:30px;
+    padding:12px 35px;
+    font-size:1.1rem;
+}
+
+/* SECTION TITLES */
+
+section h2{
+    font-weight:bold;
+    margin-bottom:40px;
+}
+
+/* EVENT CARDS */
+
+.card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    transition:0.4s;
+}
+
+.card img{
+    height:250px;
+    object-fit:cover;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card-body{
+    padding:25px;
+}
+
+.card h5,
+.card h4{
+    font-weight:bold;
+}
+
+/* BUTTONS */
+
+.btn{
+    border-radius:25px;
+}
+
+.btn-primary{
+    background:#0d6efd;
+}
+
+.btn-success{
+    background:#198754;
+}
+
+.btn-danger{
+    background:#dc3545;
+}
+
+/* REGISTRATION FORM */
+
+#register{
+    background:white;
+    padding:50px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.form-control,
+.form-select{
+    border-radius:12px;
+    padding:12px;
+}
+
+.form-control:focus,
+.form-select:focus{
+    box-shadow:0 0 10px rgba(13,110,253,0.3);
+}
+
+/* REGISTERED USER */
+
+#registrationDetails{
+    border-radius:15px;
+    margin-top:20px;
+}
+
+/* COMMUNITY BULLETIN */
+
+#bulletin .card{
+    transition:0.3s;
+}
+
+#bulletin .card:hover{
+    transform:scale(1.03);
+}
+
+/* DYNAMIC EVENT CARDS */
+
+#eventCards .card{
+    border-left:5px solid #0d6efd;
+}
+
+/* FAQ */
+
+.accordion-button{
+    font-weight:bold;
+}
+
+/* CONTACT */
+
+#contact{
+    background:white;
+    padding:50px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+/* FOOTER */
+
+footer{
+    background:#111827!important;
+}
+
+footer i{
+    cursor:pointer;
+    transition:0.3s;
+}
+
+footer i:hover{
+    color:#ffd700;
+    transform:scale(1.2);
+}
+
+/* LOCATION BUTTON */
+
+#locationBtn{
+    padding:12px 30px;
+    font-size:18px;
+}
+
+/* VIDEO */
+
+video{
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero-section h1{
+    font-size:2.4rem;
+}
+
+.hero-section{
+    padding:80px 15px;
+}
+
+}
